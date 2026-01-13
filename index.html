@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Corrida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu">
+        <h1>🏎️ Jogo de Corrida</h1>
+        <button onclick="startGame()">Start</button>
+    </div>
+
+    <div id="game">
+        <h2>Pontuação: <span id="score">0</span></h2>
+
+        <div id="gameArea">
+            <div id="player"></div>
+        </div>
+
+        <div id="controls">
+            <button onclick="moveLeft()">⬅️</button>
+            <button onclick="moveRight()">➡️</button>
+            <br><br>
+            <button onclick="endGame()">End</button>
+            <button onclick="backToMenu()">Menu</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
